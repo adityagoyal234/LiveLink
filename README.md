@@ -1,7 +1,7 @@
 # 💬 LiveLink - Connecting Others
 
 
-> A modern, full-stack real-time chat application built with 💖 using React, Node.js, Socket.IO, MongoDB, Cloudinary, and Express.js.
+> A modern, full-stack real-time chat application built using React, Node.js, Socket.IO, MongoDB, Cloudinary, and Express.js.
 
 
 ## 🚀 Features
