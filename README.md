@@ -1,12 +1,7 @@
-# 💬 Chattrix - Connecting Others
+# 💬 LiveLink - Connecting Others
 
-![Chattrix Banner](https://img.shields.io/badge/Chattrix-Chat--App-purple?style=for-the-badge&logo=chatbot&logoColor=white)
+
 > A modern, full-stack real-time chat application built with 💖 using React, Node.js, Socket.IO, MongoDB, Cloudinary, and Express.js.
-
----
-
-### Live Preview
-[Visit Chattrix App](https://chattrix-client.onrender.com)
 
 
 ## 🚀 Features
